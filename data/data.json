@@ -1,7 +1,7 @@
 {
-  "updated": "31 Dec 2026 07:52 IST",
+  "updated": "01 Jan 2027 08:04 IST",
   "latest": {
-    "date": "31 Dec 2026",
+    "date": "01 Jan 2027",
     "gold_price": 4400.0,
     "gold_mkt_cap_trillion": 30.06,
     "gold_m2_pct": 137.89,
@@ -641,7 +641,7 @@
       "m2_billions": 21800,
       "gold_mkt_cap_billions": 30060.8,
       "gold_m2_pct": 137.89,
-      "sp500": 7331.44,
+      "sp500": 7265.61,
       "silver": 41.5,
       "oil": 72.0,
       "gsr": 106.02,
